@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>The candidate journey through an RPL route</title>
+  <desc>Seven stages along a line: information, fit check, orientation, evidence building, assessment, decision and feedback, and after the decision. Support types sit under the line: advisers, language and format options, digital help, peer support, adjustments and alternative evidence.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
+  <text x="400" y="35" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">The candidate journey</text>
+  <line x1="50" y1="130" x2="750" y2="130" stroke="#02375B" stroke-width="2"/>
+  <circle cx="70" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="70" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">1</text>
+  <circle cx="170" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="170" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">2</text>
+  <circle cx="270" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="270" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">3</text>
+  <circle cx="400" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">4</text>
+  <circle cx="530" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="530" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">5</text>
+  <circle cx="640" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="640" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">6</text>
+  <circle cx="730" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="730" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">7</text>
+  <text x="70" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Information</text>
+  <text x="170" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Fit check</text>
+  <text x="270" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Orientation</text>
+  <text x="400" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Evidence building</text>
+  <text x="530" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Assessment</text>
+  <text x="640" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Decision</text>
+  <text x="730" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">After</text>
+  <rect x="40" y="200" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="150" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Adviser or mentor</text>
+  <rect x="290" y="200" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Language and format options</text>
+  <rect x="540" y="200" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="650" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Digital help</text>
+  <rect x="40" y="270" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="150" y="301" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Peer support</text>
+  <rect x="290" y="270" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="301" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Reasonable adjustments</text>
+  <rect x="540" y="270" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="650" y="301" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Alternative evidence</text>
+  <text x="400" y="375" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Support types (cyan) are offered by the provider along the whole journey.</text>
+</svg>

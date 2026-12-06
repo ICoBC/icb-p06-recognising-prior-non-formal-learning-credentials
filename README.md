@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A practical course in which programme leads, quality staff, professional bodies, policy makers and HR professionals design a recognition of prior learning route that credentials what people already know and can do.
 
 @style
@@ -92,36 +93,10 @@ A good route also protects the credential. If the route is vague, the credential
 
 An RPL route is part of the design of a credential, not an add-on. When you design a credential you decide its outcomes, level, assessment and quality assurance. The RPL route uses all of these. It points at the same outcomes and applies the same standard. It differs in how the candidate shows the outcomes.
 
-The EU Council Recommendation on micro-credentials (2022) lists validation of prior learning among the elements it expects micro-credential systems to support, and it is a stable reference for this course. <!-- VERIFY: confirm the exact wording and section of the Council Recommendation on validation of prior learning before quoting any part of it. -->
+The EU Council Recommendation on micro-credentials (2022) lists validation of prior learning among the elements it expects micro-credential systems to support, and it is a stable reference for this course.
+Status: November 2026. Watch for Commission implementation reporting and national transpositions, as these may change how your country or sector describes validation.
 
-Status as of November 2026; check before publishing. Watch for Commission implementation reporting and national transpositions, as these may change how your country or sector describes validation.
-
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Two routes to the same credential</title>
-  <desc>Diagram comparing two routes to one credential. Route A, learn then assess, leads from a programme to an assessment to the credential. Route B, assess existing evidence, leads from a portfolio of prior learning to an assessment to the same credential. Both routes meet the same standard.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <text x="400" y="40" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Two routes, one standard</text>
-  <text x="30" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Route A: learn, then assess</text>
-  <rect x="30" y="125" width="170" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="115" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Programme</text>
-  <rect x="315" y="125" width="170" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Assessment</text>
-  <line x1="200" y1="160" x2="313" y2="160" stroke="#02375B" stroke-width="2"/>
-  <polygon points="313,160 303,154 303,166" fill="#02375B"/>
-  <text x="30" y="285" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Route B: assess existing evidence</text>
-  <rect x="30" y="300" width="170" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="115" y="340" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Prior learning</text>
-  <rect x="315" y="300" width="170" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="340" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Assessment</text>
-  <line x1="200" y1="335" x2="313" y2="335" stroke="#02375B" stroke-width="2"/>
-  <polygon points="313,335 303,329 303,341" fill="#02375B"/>
-  <rect x="600" y="205" width="170" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="685" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">Same credential</text>
-  <text x="685" y="270" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Same standard</text>
-  <line x1="485" y1="160" x2="598" y2="235" stroke="#02375B" stroke-width="2"/>
-  <line x1="485" y1="335" x2="598" y2="265" stroke="#02375B" stroke-width="2"/>
-  <text x="30" y="420" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Route A is led by a provider (cyan). Route B starts from the candidate's evidence (lime).</text>
-</svg>
+![Two routes to the same credential](images/fig-01-two-routes-to-the-same-crede.svg)
 
 ### Common misunderstandings
 
@@ -138,8 +113,7 @@ The lead writes a short purpose statement for an RPL route:
 - **Purpose:** to credential applicants who already meet all five outcomes of the micro-credential through work or self-study.
 - **Standard:** the same five outcomes, at the same level, as in the programme.
 - **Not covered:** time served, job titles or letters of support alone. These can support evidence but cannot replace it.
-- **Result:** the full micro-credential, with no mention of the route on the credential itself, although the record shows the route used. <!-- VERIFY: check whether your credential data model and registry rules require the route to be recorded. -->
-
+- **Result:** the full micro-credential, with no mention of the route on the credential itself, although the record shows the route used.
 The lead then lists who the route is for: adults with at least one year of regular bookkeeping tasks, in paid work or in a family or community organisation. The lead also states that the route does not suit a candidate who has never worked with accounting software, because the programme would serve them better.
 
 **Practice activity: Write a purpose and scope statement**
@@ -234,34 +208,7 @@ Whatever model you choose, a sound route has these features.
 
 Think of the route as a path with checkpoints. Each checkpoint has an owner, a time limit and a rule.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Stages of an RPL route</title>
-  <desc>Flow diagram with five stages: enquiry and fit check, evidence collection, assessment, decision, and credential or gap plan. A feedback loop returns from the decision to evidence collection when gaps exist. A review loop sits under the route.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <text x="400" y="40" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Stages of an RPL route</text>
-  <rect x="20" y="130" width="130" height="80" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="85" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">1 Enquiry</text>
-  <text x="85" y="187" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">and fit check</text>
-  <rect x="175" y="130" width="130" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="240" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">2 Evidence</text>
-  <text x="240" y="187" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">collection</text>
-  <rect x="330" y="130" width="130" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="395" y="175" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">3 Assessment</text>
-  <rect x="485" y="130" width="130" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="550" y="175" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">4 Decision</text>
-  <rect x="640" y="130" width="140" height="80" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="710" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">5 Credential</text>
-  <text x="710" y="187" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">or gap plan</text>
-  <line x1="150" y1="170" x2="173" y2="170" stroke="#02375B" stroke-width="2"/>
-  <line x1="305" y1="170" x2="328" y2="170" stroke="#02375B" stroke-width="2"/>
-  <line x1="460" y1="170" x2="483" y2="170" stroke="#02375B" stroke-width="2"/>
-  <line x1="615" y1="170" x2="638" y2="170" stroke="#02375B" stroke-width="2"/>
-  <path d="M 550 212 L 550 270 L 240 270 L 240 212" fill="none" stroke="#F78222" stroke-width="2"/>
-  <polygon points="240,212 234,224 246,224" fill="#F78222"/>
-  <text x="395" y="295" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Gaps found: add evidence or complete a gap task</text>
-  <path d="M 85 212 L 85 370 L 710 370 L 710 212" fill="none" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="395" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Moderation, appeals and route review run across all stages</text>
-</svg>
+![Stages of an RPL route](images/fig-02-stages-of-an-rpl-route.svg)
 
 ### Matching model to credential
 
@@ -383,8 +330,7 @@ Assessors judge evidence against the rules below. They are used in many assessme
 - **Current:** the evidence shows what the candidate can do now, or is recent enough to be relied on for this field. Fast-changing fields need more recent evidence.
 - **Reliable:** different assessors would reach the same judgement from the same evidence.
 
-State these rules in your evidence guide, and give an example of each. For instance, "current" for a software role may mean evidence from the last three years, while for a long-established craft it may be longer. <!-- VERIFY: set currency periods with subject experts for your own credential; do not copy periods from other sectors. -->
-
+State these rules in your evidence guide, and give an example of each. For instance, "current" for a software role may mean evidence from the last three years, while for a long-established craft it may be longer.
 ### The evidence guide and assessor instructions
 
 An **evidence guide** is a document that tells candidates and assessors what evidence is expected for each outcome. For each outcome include:
@@ -405,45 +351,7 @@ An **evidence guide** is a document that tells candidates and assessors what evi
 - When to refer a case to a second assessor.
 - How to give feedback to the candidate.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>A portfolio with evidence types</title>
-  <desc>A portfolio folder in the centre linked to six evidence types: work products, records of learning, third-party statements, observation, interview and reflective account. Below, five rules of evidence are listed: valid, sufficient, authentic, current, reliable.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <text x="400" y="35" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">A portfolio and its evidence types</text>
-  <rect x="320" y="110" width="160" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="150" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">Portfolio</text>
-  <text x="400" y="175" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">for one outcome</text>
-  <rect x="30" y="60" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="130" y="91" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Work products</text>
-  <rect x="30" y="130" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="130" y="161" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Records of learning</text>
-  <rect x="30" y="200" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="130" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Third-party statements</text>
-  <rect x="570" y="60" width="200" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="670" y="91" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Observation</text>
-  <rect x="570" y="130" width="200" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="670" y="161" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Interview or viva</text>
-  <rect x="570" y="200" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="670" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Reflective account</text>
-  <line x1="230" y1="85" x2="320" y2="140" stroke="#02375B" stroke-width="2"/>
-  <line x1="230" y1="155" x2="320" y2="155" stroke="#02375B" stroke-width="2"/>
-  <line x1="230" y1="225" x2="320" y2="175" stroke="#02375B" stroke-width="2"/>
-  <line x1="570" y1="85" x2="480" y2="140" stroke="#02375B" stroke-width="2"/>
-  <line x1="570" y1="155" x2="480" y2="155" stroke="#02375B" stroke-width="2"/>
-  <line x1="570" y1="225" x2="480" y2="175" stroke="#02375B" stroke-width="2"/>
-  <text x="30" y="300" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Rules of evidence</text>
-  <rect x="30" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="95" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Valid</text>
-  <rect x="175" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="240" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Sufficient</text>
-  <rect x="320" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="385" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Authentic</text>
-  <rect x="465" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="530" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Current</text>
-  <rect x="610" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="675" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Reliable</text>
-  <text x="30" y="410" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Lime: candidate-supplied evidence. Cyan: evidence created in assessment.</text>
-</svg>
+![A portfolio with evidence types](images/fig-03-a-portfolio-with-evidence-ty.svg)
 
 ### AI tools that pre-screen evidence: limits and oversight
 
@@ -454,8 +362,7 @@ They also have limits. Plan for these.
 - **They can be wrong.** A tool may link a document to the wrong outcome, miss a relevant passage or accept weak evidence because the wording matches the outcome.
 - **They can be biased.** Tools trained on certain kinds of text may handle some writing styles, languages or formats less well. Candidates who write in a second language, or whose work is not text-based, may be disadvantaged.
 - **They cannot judge authenticity or context well.** Whether a work sample is the candidate's own, or whether it shows current practice, calls for human judgement.
-- **They raise data protection questions.** Portfolios hold personal data and sometimes employer data. Check the legal basis and the rules on processing and storage. <!-- VERIFY: confirm which data protection rules apply in your jurisdiction and whether any rules on automated decision-making apply to your route. -->
-
+- **They raise data protection questions.** Portfolios hold personal data and sometimes employer data. Check the legal basis and the rules on processing and storage.
 Oversight measures:
 
 1. A qualified assessor makes every award and refusal decision.
@@ -581,47 +488,7 @@ When evidence does not meet all outcomes, the candidate needs useful feedback. W
 
 A good gap plan has a clear scope, a date and a cost. It does not require the candidate to repeat what they have already shown.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>The candidate journey through an RPL route</title>
-  <desc>Seven stages along a line: information, fit check, orientation, evidence building, assessment, decision and feedback, and after the decision. Support types sit under the line: advisers, language and format options, digital help, peer support, adjustments and alternative evidence.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <text x="400" y="35" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">The candidate journey</text>
-  <line x1="50" y1="130" x2="750" y2="130" stroke="#02375B" stroke-width="2"/>
-  <circle cx="70" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="70" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">1</text>
-  <circle cx="170" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">2</text>
-  <circle cx="270" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="270" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">3</text>
-  <circle cx="400" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">4</text>
-  <circle cx="530" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="530" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">5</text>
-  <circle cx="640" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="640" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">6</text>
-  <circle cx="730" cy="130" r="22" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="730" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">7</text>
-  <text x="70" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Information</text>
-  <text x="170" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Fit check</text>
-  <text x="270" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Orientation</text>
-  <text x="400" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Evidence building</text>
-  <text x="530" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Assessment</text>
-  <text x="640" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Decision</text>
-  <text x="730" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">After</text>
-  <rect x="40" y="200" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="150" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Adviser or mentor</text>
-  <rect x="290" y="200" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Language and format options</text>
-  <rect x="540" y="200" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="650" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Digital help</text>
-  <rect x="40" y="270" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="150" y="301" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Peer support</text>
-  <rect x="290" y="270" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="301" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Reasonable adjustments</text>
-  <rect x="540" y="270" width="220" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="650" y="301" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Alternative evidence</text>
-  <text x="400" y="375" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Support types (cyan) are offered by the provider along the whole journey.</text>
-</svg>
+![The candidate journey through an RPL route](images/fig-04-the-candidate-journey-throug.svg)
 
 ### Support when AI tools are in the process
 
@@ -721,8 +588,7 @@ Barriers to watch for:
 - **Digital access.** Uploads and online meetings assume devices and bandwidth.
 - **Trust.** Candidates who had poor experiences in formal education may be wary of assessment.
 
-An equity review of your route asks, for each stage: who might struggle here, why and what would help. Collect simple data to see whether the route reaches its intended groups, such as the number of enquiries, completions and outcomes by candidate group, within the limits of data protection law and with clear consent. <!-- VERIFY: confirm which candidate data can be collected and used for equity monitoring under the data protection and equality rules that apply to your organisation. -->
-
+An equity review of your route asks, for each stage: who might struggle here, why and what would help. Collect simple data to see whether the route reaches its intended groups, such as the number of enquiries, completions and outcomes by candidate group, within the limits of data protection law and with clear consent.
 ### Cost and funding
 
 Cost is a design variable. A route that costs more than the programme for the same result will not serve the people it was designed for. Think about who pays and how.
@@ -737,56 +603,17 @@ Ways to manage cost:
 - **Scale assessment effort to need.** Credit transfer for already assured certificates costs less than a full portfolio review.
 - **Publish a clear fee schedule.** Show what each stage costs and what is included. Avoid hidden charges.
 - **Offer fee waivers or sliding scales** for candidates with low income, where your funding allows.
-- **Seek public or sector funding.** Some public agencies, sector funds and employers support RPL for target groups. Check which schemes exist in your jurisdiction. <!-- VERIFY: identify current national, regional or sector funding schemes for RPL in your own jurisdiction; do not assume any scheme exists. -->
-- **Let employers contribute.** Employers can release time for candidates and provide evidence or observation opportunities.
+- **Seek public or sector funding.** Some public agencies, sector funds and employers support RPL for target groups. Check which schemes exist in your jurisdiction.- **Let employers contribute.** Employers can release time for candidates and provide evidence or observation opportunities.
 - **Count the benefits.** Time saved by candidates, faster entry to the labour market and better use of programme places are all benefits to weigh against cost.
 
 Use illustrative figures only when you plan. Replace them with your own costs before publishing a fee.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Barriers and responses in RPL</title>
-  <desc>Two columns. The left column lists six barriers: awareness, language and literacy, evidence access, time, cost and digital access. The right column lists matching responses: outreach, plain language and oral options, alternative evidence, templates and limits, fee schedule and waivers, non-digital option. Arrows connect each barrier to its response.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <text x="400" y="35" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Barriers and responses</text>
-  <text x="170" y="75" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Barrier</text>
-  <text x="630" y="75" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Response</text>
-  <rect x="40" y="90" width="260" height="46" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="119" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Awareness</text>
-  <rect x="500" y="90" width="260" height="46" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="119" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Outreach with partners</text>
-  <rect x="40" y="150" width="260" height="46" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="179" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Language and literacy</text>
-  <rect x="500" y="150" width="260" height="46" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="179" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Plain language, oral options</text>
-  <rect x="40" y="210" width="260" height="46" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="239" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Evidence access</text>
-  <rect x="500" y="210" width="260" height="46" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="239" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Alternative evidence</text>
-  <rect x="40" y="270" width="260" height="46" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="299" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Time</text>
-  <rect x="500" y="270" width="260" height="46" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="299" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Templates, item limits</text>
-  <rect x="40" y="330" width="260" height="46" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="359" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Cost</text>
-  <rect x="500" y="330" width="260" height="46" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="359" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Fee schedule, waivers</text>
-  <rect x="40" y="390" width="260" height="46" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="419" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Digital access</text>
-  <rect x="500" y="390" width="260" height="46" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="419" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Non-digital option</text>
-  <line x1="300" y1="113" x2="498" y2="113" stroke="#02375B" stroke-width="2"/>
-  <line x1="300" y1="173" x2="498" y2="173" stroke="#02375B" stroke-width="2"/>
-  <line x1="300" y1="233" x2="498" y2="233" stroke="#02375B" stroke-width="2"/>
-  <line x1="300" y1="293" x2="498" y2="293" stroke="#02375B" stroke-width="2"/>
-  <line x1="300" y1="353" x2="498" y2="353" stroke="#02375B" stroke-width="2"/>
-  <line x1="300" y1="413" x2="498" y2="413" stroke="#02375B" stroke-width="2"/>
-</svg>
+![Barriers and responses in RPL](images/fig-05-barriers-and-responses-in-rp.svg)
 
 ### Policy context and quality assurance
 
-RPL sits within public and sector policy. Many countries have national approaches to validation of non-formal and informal learning, and European policy documents refer to it. The EU Council Recommendation on micro-credentials (2022) is a stable reference. Check how your own country has applied it, and what rules your accreditation or quality body sets for RPL. <!-- VERIFY: identify the national validation framework and any quality assurance rules that apply to your credential and jurisdiction. -->
-
-Status as of November 2026; check before publishing. Watch for Commission implementation reporting and national transpositions.
+RPL sits within public and sector policy. Many countries have national approaches to validation of non-formal and informal learning, and European policy documents refer to it. The EU Council Recommendation on micro-credentials (2022) is a stable reference. Check how your own country has applied it, and what rules your accreditation or quality body sets for RPL.
+Status: November 2026. Watch for Commission implementation reporting and national transpositions.
 
 Quality assurance for RPL includes:
 
@@ -797,8 +624,7 @@ Quality assurance for RPL includes:
 - **Appeals.** Provide a clear route for candidates to question a decision, with a time limit and an independent reviewer.
 - **Oversight of AI.** Record any AI use, the checks you made, the findings and the decision to continue or stop.
 
-For professional bodies, link the RPL route to registration or licensing rules. Where a legal or regulatory body sets entry requirements, check that your route is accepted. <!-- VERIFY: confirm whether regulators or licensing bodies in your sector accept RPL as an entry route. -->
-
+For professional bodies, link the RPL route to registration or licensing rules. Where a legal or regulatory body sets entry requirements, check that your route is accepted.
 **Worked example: A university makes a route affordable**
 
 *Context: a university, college or training provider.* A university continuing education unit offers a micro-credential in "Data literacy for public administration". The unit lead (E1) and the finance officer review the draft RPL route. The first plan has a portfolio review by two assessors at an illustrative fee of 400 currency units, while the programme itself costs 600 units. The lead sees that most candidates would find the fee too high.
@@ -809,8 +635,7 @@ The team revises the route:
 - **Reduced evidence load.** Maximum eight evidence items. A template maps each item to outcomes.
 - **One assessor for clear cases.** A second assessor reviews borderline cases and a 15 per cent sample (illustrative).
 - **Fee schedule.** Fit check free. Assessment fee of 150 units. Gap task, where needed, 50 units (illustrative).
-- **Fee waivers.** A small fund for candidates receiving public benefits, from an access budget. <!-- VERIFY: confirm funding source and eligibility rules with your finance office. -->
-- **Employer contribution.** Partner agencies release staff for two hours of preparation time.
+- **Fee waivers.** A small fund for candidates receiving public benefits, from an access budget.- **Employer contribution.** Partner agencies release staff for two hours of preparation time.
 - **Equity data.** The unit records enquiries and completions by age band and employment status, with consent, and reviews the data after the first cohort.
 
 The lead writes a one-page cost note for the faculty board that shows the cost per candidate for the issuer, the fee and the effort asked of candidates.
@@ -874,7 +699,7 @@ Moderation and regular data review keep judgements consistent and show where to 
 [( )] Employers cannot contribute to RPL.
 [(X)] Funding options depend on your jurisdiction, so you must check which schemes exist before planning on them.
 [( )] A fee waiver always lowers the standard.
-[[?]] Think about the VERIFY note in the text.
+[[?]] Think about the note on funding in the text.
 ****
 Funding differs by country, region and sector. Do not assume a scheme exists. Employers can contribute, for example by releasing time, and a waiver changes cost, not the standard.
 ****
@@ -895,7 +720,7 @@ Choose one credential from your own context, real or realistic. It can be a micr
 4. **Assessor instructions** (Module 3): steps, authenticity checks, recording, conflicts of interest, referral and feedback.
 5. **AI statement** (Modules 2, 3 and 4): whether any AI tool is used for pre-screening, what it may and may not do, who decides, the notice to candidates, the human review option and the oversight checks.
 6. **Candidate guidance and support plan** (Module 4): information summary, fit check questions, support types, adviser and assessor separation, alternative evidence and gap plan.
-7. **Equity and cost plan** (Module 5): barriers and responses, illustrative cost table, fee and waiver approach, funding ideas, review measures and the status of any item you need to check, marked VERIFY.
+7. **Equity and cost plan** (Module 5): barriers and responses, illustrative cost table, fee and waiver approach, funding ideas, review measures and the status of any item you need to check, clearly marked.
 
 Use illustrative figures and label them as such. Do not name commercial products or vendors. Do not include personal data of real people.
 
@@ -923,7 +748,7 @@ Assessors rate each criterion as **Not yet**, **Meets** or **Exceeds**.
 | 5. AI statement and oversight (Outcomes 2 and 3) | AI use, if any, is unexplained, or a tool makes decisions, or candidates are not informed. | The statement says what any tool may and may not do, who decides, how candidates are told and how to request human review. Oversight checks are named. | As Meets, and the plan includes checks of tool results across candidate groups and a rule for stopping the tool. |
 | 6. Candidate guidance and support (Outcome 3) | Guidance is missing or assumes records and digital access. Adviser and assessor roles are mixed. | Information summary, fit check, support types and a gap plan are present. Adviser and assessor roles are separated. | As Meets, and support is mapped to each stage with a named owner and a response time. |
 | 7. Equity and cost (Outcome 4) | Barriers are not identified, or the fee is higher than the programme without justification. | Barriers and responses are linked to stages. Costs and fees are shown with illustrative figures. Funding ideas and review measures are stated. | As Meets, and the plan includes equity monitoring by group, a waiver approach and a cost comparison with the programme route. |
-| 8. Clarity, accuracy and professional quality | Text is hard to follow, has unsupported claims or invented sources. | Text is clear, organised and accurate. Items to check are marked VERIFY. | As Meets, and the document is ready for use by candidates and assessors with consistent terms. |
+| 8. Clarity, accuracy and professional quality | Text is hard to follow, has unsupported claims or invented sources. | Text is clear, organised and accurate. Items to check are clearly marked. | As Meets, and the document is ready for use by candidates and assessors with consistent terms. |
 
 ### Pass rule
 
@@ -1047,15 +872,7 @@ An equity review identifies barriers by stage and plans responses. It is support
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing. Confirm that each source is current and that links, titles and versions match your own checks. The titles below name official texts and framework owners. Search for them on the websites of the issuing bodies.
+Status: November 2026. Confirm that each source is current and that links, titles and versions match your own checks. The titles below name official texts and framework owners. Search for them on the websites of the issuing bodies.
 
-- **Council of the European Union.** Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability. Published in the Official Journal of the European Union. <!-- VERIFY: confirm the date, the OJ reference and the wording before citing. -->
-- **Council of the European Union.** Council Recommendation of 20 December 2012 on the validation of non-formal and informal learning. Published in the Official Journal of the European Union. <!-- VERIFY: confirm the date and the OJ reference before citing. -->
-- **European Centre for the Development of Vocational Training (Cedefop) and European Commission.** European guidelines for validating non-formal and informal learning. <!-- VERIFY: confirm the current edition and publisher details. -->
-- **European Commission.** European Skills, Competences, Qualifications and Occupations (ESCO) and the Europass initiative, as references for describing skills and learning outcomes. <!-- VERIFY: confirm current status and scope of these services. -->
-- **UNESCO.** Guidelines for the recognition, validation and accreditation of the outcomes of non-formal and informal learning. UNESCO Institute for Lifelong Learning. <!-- VERIFY: confirm the title and edition. -->
-- **ICoBC.** ICoBC Credentialing Skills Framework (ICSF) and the VRITE quality model. Available from ICoBC (info@icobc.net). <!-- VERIFY: add the published title and version of the ICSF and the VRITE description. -->
-- **Your national qualifications authority and quality assurance body.** National rules and guidance on validation of non-formal and informal learning in your country. <!-- VERIFY: add the specific national documents that apply to your jurisdiction. -->
-- **Your data protection authority.** Guidance on processing personal data and on automated decision-making in education and assessment. <!-- VERIFY: add the specific guidance for your jurisdiction. -->
-
+- **Council of the European Union.** Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability. Published in the Official Journal of the European Union.- **Council of the European Union.** Council Recommendation of 20 December 2012 on the validation of non-formal and informal learning. Published in the Official Journal of the European Union.- **European Centre for the Development of Vocational Training (Cedefop) and European Commission.** European guidelines for validating non-formal and informal learning.- **European Commission.** European Skills, Competences, Qualifications and Occupations (ESCO) and the Europass initiative, as references for describing skills and learning outcomes.- **UNESCO.** Guidelines for the recognition, validation and accreditation of the outcomes of non-formal and informal learning. UNESCO Institute for Lifelong Learning.- **ICoBC.** ICoBC Credentialing Skills Framework (ICSF) and the VRITE quality model. Available from ICoBC (info@icobc.net).- **Your national qualifications authority and quality assurance body.** National rules and guidance on validation of non-formal and informal learning in your country.- **Your data protection authority.** Guidance on processing personal data and on automated decision-making in education and assessment.
 Prerequisite course: ICB-P02 Assessment Design for Credentials: Valid, Reliable, Fair.

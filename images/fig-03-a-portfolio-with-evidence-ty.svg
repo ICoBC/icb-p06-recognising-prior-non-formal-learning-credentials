@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>A portfolio with evidence types</title>
+  <desc>A portfolio folder in the centre linked to six evidence types: work products, records of learning, third-party statements, observation, interview and reflective account. Below, five rules of evidence are listed: valid, sufficient, authentic, current, reliable.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <text x="400" y="35" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">A portfolio and its evidence types</text>
+  <rect x="320" y="110" width="160" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="150" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">Portfolio</text>
+  <text x="400" y="175" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">for one outcome</text>
+  <rect x="30" y="60" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="130" y="91" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Work products</text>
+  <rect x="30" y="130" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="130" y="161" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Records of learning</text>
+  <rect x="30" y="200" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="130" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Third-party statements</text>
+  <rect x="570" y="60" width="200" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="670" y="91" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Observation</text>
+  <rect x="570" y="130" width="200" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="670" y="161" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Interview or viva</text>
+  <rect x="570" y="200" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="670" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Reflective account</text>
+  <line x1="230" y1="85" x2="320" y2="140" stroke="#02375B" stroke-width="2"/>
+  <line x1="230" y1="155" x2="320" y2="155" stroke="#02375B" stroke-width="2"/>
+  <line x1="230" y1="225" x2="320" y2="175" stroke="#02375B" stroke-width="2"/>
+  <line x1="570" y1="85" x2="480" y2="140" stroke="#02375B" stroke-width="2"/>
+  <line x1="570" y1="155" x2="480" y2="155" stroke="#02375B" stroke-width="2"/>
+  <line x1="570" y1="225" x2="480" y2="175" stroke="#02375B" stroke-width="2"/>
+  <text x="30" y="300" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Rules of evidence</text>
+  <rect x="30" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="95" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Valid</text>
+  <rect x="175" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="240" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Sufficient</text>
+  <rect x="320" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="385" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Authentic</text>
+  <rect x="465" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="530" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Current</text>
+  <rect x="610" y="315" width="130" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="675" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Reliable</text>
+  <text x="30" y="410" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Lime: candidate-supplied evidence. Cyan: evidence created in assessment.</text>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Two routes to the same credential</title>
+  <desc>Diagram comparing two routes to one credential. Route A, learn then assess, leads from a programme to an assessment to the credential. Route B, assess existing evidence, leads from a portfolio of prior learning to an assessment to the same credential. Both routes meet the same standard.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <text x="400" y="40" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Two routes, one standard</text>
+  <text x="30" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Route A: learn, then assess</text>
+  <rect x="30" y="125" width="170" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="115" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Programme</text>
+  <rect x="315" y="125" width="170" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Assessment</text>
+  <line x1="200" y1="160" x2="313" y2="160" stroke="#02375B" stroke-width="2"/>
+  <polygon points="313,160 303,154 303,166" fill="#02375B"/>
+  <text x="30" y="285" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Route B: assess existing evidence</text>
+  <rect x="30" y="300" width="170" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="115" y="340" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Prior learning</text>
+  <rect x="315" y="300" width="170" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="340" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">Assessment</text>
+  <line x1="200" y1="335" x2="313" y2="335" stroke="#02375B" stroke-width="2"/>
+  <polygon points="313,335 303,329 303,341" fill="#02375B"/>
+  <rect x="600" y="205" width="170" height="90" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="685" y="245" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">Same credential</text>
+  <text x="685" y="270" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Same standard</text>
+  <line x1="485" y1="160" x2="598" y2="235" stroke="#02375B" stroke-width="2"/>
+  <line x1="485" y1="335" x2="598" y2="265" stroke="#02375B" stroke-width="2"/>
+  <text x="30" y="420" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Route A is led by a provider (cyan). Route B starts from the candidate's evidence (lime).</text>
+</svg>

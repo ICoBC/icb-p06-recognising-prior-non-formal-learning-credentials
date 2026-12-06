@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Stages of an RPL route</title>
+  <desc>Flow diagram with five stages: enquiry and fit check, evidence collection, assessment, decision, and credential or gap plan. A feedback loop returns from the decision to evidence collection when gaps exist. A review loop sits under the route.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
+  <text x="400" y="40" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Stages of an RPL route</text>
+  <rect x="20" y="130" width="130" height="80" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
+  <text x="85" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">1 Enquiry</text>
+  <text x="85" y="187" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">and fit check</text>
+  <rect x="175" y="130" width="130" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="240" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">2 Evidence</text>
+  <text x="240" y="187" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">collection</text>
+  <rect x="330" y="130" width="130" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="395" y="175" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">3 Assessment</text>
+  <rect x="485" y="130" width="130" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="550" y="175" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B">4 Decision</text>
+  <rect x="640" y="130" width="140" height="80" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="710" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#FFFFFF">5 Credential</text>
+  <text x="710" y="187" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">or gap plan</text>
+  <line x1="150" y1="170" x2="173" y2="170" stroke="#02375B" stroke-width="2"/>
+  <line x1="305" y1="170" x2="328" y2="170" stroke="#02375B" stroke-width="2"/>
+  <line x1="460" y1="170" x2="483" y2="170" stroke="#02375B" stroke-width="2"/>
+  <line x1="615" y1="170" x2="638" y2="170" stroke="#02375B" stroke-width="2"/>
+  <path d="M 550 212 L 550 270 L 240 270 L 240 212" fill="none" stroke="#F78222" stroke-width="2"/>
+  <polygon points="240,212 234,224 246,224" fill="#F78222"/>
+  <text x="395" y="295" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Gaps found: add evidence or complete a gap task</text>
+  <path d="M 85 212 L 85 370 L 710 370 L 710 212" fill="none" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="400" y="395" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Moderation, appeals and route review run across all stages</text>
+</svg>
